@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Haa Hoang Danh </title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">⚡</div>
+      <div>
+        <h1>HHD TOOL</h1>
+        <p>Discord Auto Reg · Web Edition</p>
+      </div>
+    </div>
+    <div class="status-pill" id="status-pill">● IDLE</div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>🚀 Điều khiển</h2>
+      <div class="row">
+        <label>Số acc</label>
+        <input id="count" type="number" min="1" value="1">
+      </div>
+      <div class="row">
+        <label><input id="loop" type="checkbox"> Loop vô hạn</label>
+      </div>
+      <div class="actions">
+        <button id="btn-start" class="btn-primary">▶ Bắt đầu</button>
+        <button id="btn-stop" class="btn-danger">■ Dừng</button>
+      </div>
+      <div class="stats" id="stats">Acc: 0 · OK: 0 · Fail: 0</div>
+    </section>
+
+    <section class="card">
+      <h2>⚙️ Config</h2>
+      <div class="row"><label>Prefix</label><input id="cfg-prefix"></div>
+      <div class="row"><label>Password</label><input id="cfg-pass"></div>
+      <div class="row"><label>Bio</label><input id="cfg-bio"></div>
+      <div class="row"><label>Pronouns</label><input id="cfg-pronouns"></div>
+      <div class="row"><label>Wait (s)</label><input id="cfg-wait" type="number"></div>
+      <div class="row"><label><input id="cfg-join" type="checkbox"> Auto join</label></div>
+      <div class="row"><label><input id="cfg-captcha" type="checkbox"> Auto captcha</label></div>
+      <button id="btn-save-cfg" class="btn-primary">💾 Lưu</button>
+    </section>
+
+    <section class="card">
+      <h2>🔗 Invite Links</h2>
+      <div class="row">
+        <input id="inv-new" placeholder="https://discord.gg/...">
+        <button id="inv-add">+</button>
+      </div>
+      <ul id="inv-list" class="list"></ul>
+    </section>
+
+    <section class="card">
+      <h2>🔑 Groq Keys</h2>
+      <div class="row">
+        <input id="gq-new" placeholder="gsk_...">
+        <button id="gq-add">+</button>
+      </div>
+      <ul id="gq-list" class="list"></ul>
+    </section>
+
+    <section class="card span-full">
+      <h2>📋 Tokens <span id="token-count" class="badge">0</span></h2>
+      <div class="row">
+        <input id="token-search" placeholder="🔎 Tìm...">
+        <button id="btn-copy-all">📋 Copy all</button>
+        <button id="btn-del-all" class="btn-danger">🗑️ Xóa all</button>
+      </div>
+      <ul id="token-list" class="list"></ul>
+    </section>
+
+    <section class="card span-full">
+      <h2>📜 Logs</h2>
+      <div id="logs" class="logs"></div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
